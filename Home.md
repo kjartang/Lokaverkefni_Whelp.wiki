@@ -8,7 +8,7 @@ Til þess að gera review þarf notandinn að vera loggaður inn en hver sem er 
 
 ## Verkefna skipting
 
-Bjarki Virkni:
+### Bjarki Virkni:
 Dagur 1 Mán: Ég og Kjartan vorum að hugsa um hugmyndir um hvað við ætluðum að gera, og komumst að því að gera vefsíðu.
 
 Dagur 2 Þri: Töluðum betur og ákvaðum að gera íslenska útgáfu af Yelp.com sem er síða með alskonar upplýsingum um veitingastaði, og

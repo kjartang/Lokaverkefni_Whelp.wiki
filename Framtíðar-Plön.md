@@ -1,4 +1,4 @@
-Framtíðar plönin snérust mikið um virkni. Við vildum hafa betur umbætta virkni fyrir síðun fyrir meira smooth performance, einsog t.d. hafa allt content includað í eitt frontpage í stað þess að vera með fullt af mismunandi skjölum, við reyndum að gera þá virkni en fengum það ekki til þess að virka.
+Framtíðar plönin snérust mikið um virkni. Við vildum hafa betur umbætta virkni fyrir síðuna fyrir meira smooth performance, einsog t.d. hafa allt content includað í eitt frontpage í stað þess að vera með fullt af mismunandi skjölum, við reyndum að gera þá virkni en fengum það ekki til þess að virka.
 
 Styling. Við áttum eftir að style'a svoldið síðuna og gera hana betri fyrir notendurnar og auðveldari á augun.
 

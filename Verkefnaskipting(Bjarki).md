@@ -1,4 +1,4 @@
-## Bjarki Virkni:
+## Bjarki Virkni 0%:
 Dagur 1 Mán: Ég og Kjartan vorum að hugsa um hugmyndir um hvað við ætluðum að gera, og komumst að því að gera vefsíðu.
 
 Dagur 2 Þri: Töluðum betur og ákvaðum að gera íslenska útgáfu af Yelp.com sem er síða með alskonar upplýsingum um veitingastaði, og

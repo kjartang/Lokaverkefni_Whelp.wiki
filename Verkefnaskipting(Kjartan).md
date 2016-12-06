@@ -1,4 +1,4 @@
-##Kjartan :
+##Kjartan virkni:
 
 Dagur 1 Mán: Ég og Bjarki vorum að hugsa um hugmyndir um hvað við ætluðum að gera, og komumst að því að gera vefsíðu.
 

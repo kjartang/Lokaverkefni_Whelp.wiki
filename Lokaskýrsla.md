@@ -1,4 +1,3 @@
-# Lokaskýrsla
 ## Kjartan og Bjarki(Verkefnalýsing)
 
 Við ákvaðum að búa til íslenska útgáfu af Yelp.com sem er vefsíða með upplýsingar á veitingastöðum og margt fleira,. Við kölluðum hana Whelp. 
